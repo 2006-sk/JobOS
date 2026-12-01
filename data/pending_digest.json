@@ -1,1 +1,139 @@
-[]
+[
+ {
+  "listing": {
+   "id": "workday:micron:External:JR118749",
+   "company": "Micron",
+   "title": "Intern - Advanced Packaging Technology Design and Data Analysis",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Design-and-Data-Analysis_JR118749",
+   "locations": [
+    "Fab 10A, Singapore"
+   ],
+   "posted_at": 1796126573,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR118745",
+   "company": "Micron",
+   "title": "Intern - Advanced Packaging Technology Development Process Integration",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/Fab-10A-Singapore/Intern---Advanced-Packaging-Technology-Development-Process-Integration_JR118745",
+   "locations": [
+    "Fab 10A, Singapore"
+   ],
+   "posted_at": 1796126573,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR113527",
+   "company": "Micron",
+   "title": "Design Engineer - HBM Layout INTERN",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/Jalisco-Mexico/Design-Engineer---HBM-Layout-INTERN_JR113527",
+   "locations": [
+    "Jalisco, Mexico"
+   ],
+   "posted_at": 1796040173,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:nvidia:NVIDIAExternalCareerSite:JR2029525",
+   "company": "NVIDIA",
+   "title": "Optical Package Test Engineer - New College Grad 2027",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525",
+   "locations": [
+    "US, CA, Santa Clara"
+   ],
+   "posted_at": 1796040172,
+   "source_ats": "workday",
+   "board_token": "nvidia:NVIDIAExternalCareerSite",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:nvidia:NVIDIAExternalCareerSite:JR2030365",
+   "company": "NVIDIA",
+   "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/job/Taiwan-Taipei/Mixed-Signal-Analog-Circuit-Designer--RDSS-Intern-_JR2030365",
+   "locations": [],
+   "posted_at": 1796126573,
+   "source_ats": "workday",
+   "board_token": "nvidia:NVIDIAExternalCareerSite",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:new-grad:33060af7-281e-4188-9adf-e13a5597dc9e",
+   "company": "NVIDIA",
+   "title": "Optical Package Test Engineer New Grad",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Optical-Package-Test-Engineer---New-College-Grad-2027_JR2029525",
+   "locations": [
+    "Santa Clara, CA",
+    "United States"
+   ],
+   "posted_at": 1795996800,
+   "source_ats": "aggregator",
+   "board_token": "new-grad",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1796111130,
+   "sponsorship": "Other"
+  },
+  "tier": "1",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ }
+]
