@@ -135,5 +135,51 @@
   "level": "new-grad",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2026:ff2a9699-5faa-4ee4-abda-ffc8fd0382a1",
+   "company": "Rivian",
+   "title": "FPGA Design Intern",
+   "url": "https://go.vansh.nyc/1OF",
+   "locations": [
+    "Champaign, IL"
+   ],
+   "posted_at": 1796173709,
+   "source_ats": "aggregator",
+   "board_token": "summer2026",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": 1796173766,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:e3cf6509-f322-4163-a238-7211a0f99a57",
+   "company": "Rivian",
+   "title": "FPGA Design Engineering Intern - FPGA Design",
+   "url": "https://careers.rivian.com/jobs/38593?icims=1&lang=en-us",
+   "locations": [
+    "Champaign, IL"
+   ],
+   "posted_at": 1796162040,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1796167335,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
