@@ -181,5 +181,74 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:intel:External:JR0289484",
+   "company": "Intel",
+   "title": "GPU Pre SIlicon Validation Intern",
+   "url": "https://intel.wd1.myworkdayjobs.com/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Validation-Intern_JR0289484-1",
+   "locations": [
+    "Costa Rica, San Jose"
+   ],
+   "posted_at": 1796219037,
+   "source_ats": "workday",
+   "board_token": "intel:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:intel:External:JR0289480",
+   "company": "Intel",
+   "title": "GPU Pre SIlicon Performance Validation Student Worker",
+   "url": "https://intel.wd1.myworkdayjobs.com/job/Costa-Rica-San-Jose/GPU-Pre-SIlicon-Performance-Validation-Student-Worker_JR0289480",
+   "locations": [
+    "Costa Rica, San Jose"
+   ],
+   "posted_at": 1796219037,
+   "source_ats": "workday",
+   "board_token": "intel:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2026:1e260067-afae-4bca-85ee-4ecea1fd06c3",
+   "company": "Micron Technology",
+   "title": "SSD Hardware Engineering Intern",
+   "url": "https://go.vansh.nyc/1QH",
+   "locations": [
+    "Longmont, CO"
+   ],
+   "posted_at": 1794875993,
+   "source_ats": "aggregator",
+   "board_token": "summer2026",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": 1796285208,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
