@@ -340,5 +340,28 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:kla:UR:2643486",
+   "company": "KLA",
+   "title": "Mechanical Engineering Internship",
+   "url": "https://kla.wd1.myworkdayjobs.com/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "posted_at": 1796133091,
+   "source_ats": "workday",
+   "board_token": "kla:UR",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
