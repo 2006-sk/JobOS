@@ -503,5 +503,74 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:kla:UR:2643759",
+   "company": "KLA",
+   "title": "Electrical Engineering Intern",
+   "url": "https://kla.wd1.myworkdayjobs.com/job/Milpitas-CA/Electrical-Engineering-Intern_2643759",
+   "locations": [
+    "Milpitas, CA"
+   ],
+   "posted_at": 1796656756,
+   "source_ats": "workday",
+   "board_token": "kla:UR",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R269870",
+   "company": "Analog Devices",
+   "title": "PCB Design Co-Op (Jan-June)",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-MA-Chelmsford-Elizabeth/PCB-Design-Co-Op--Jan-June-_R269870",
+   "locations": [
+    "US, MA, Chelmsford, Elizabeth"
+   ],
+   "posted_at": 1796656754,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R269868",
+   "company": "Analog Devices",
+   "title": "Test Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-CA-San-Jose-Rio-Robles/Test-Engineering-Intern_R269868",
+   "locations": [
+    "US, CA, San Jose, Rio Robles"
+   ],
+   "posted_at": 1796656754,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
