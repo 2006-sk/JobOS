@@ -572,5 +572,28 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:d5d09226-52fc-4231-968a-bb917931cf1f",
+   "company": "Western Digital",
+   "title": "HDD Test Engineer Intern",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000166076864",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted_at": 1796770712,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1796772459,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
