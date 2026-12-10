@@ -595,5 +595,72 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R269966",
+   "company": "Analog Devices",
+   "title": "Design Verification Engineer Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966",
+   "locations": [],
+   "posted_at": 1796933067,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R269924",
+   "company": "Analog Devices",
+   "title": "Manufacturing Test Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-MA-Chelmsford-Alpha/Manufacturing-Test-Engineering-Intern_R269924",
+   "locations": [
+    "US, MA, Chelmsford, Alpha"
+   ],
+   "posted_at": 1796846667,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:globalfoundries:External:JR-2601211",
+   "company": "GlobalFoundries",
+   "title": "JEDI NCG 3D Heterogeneous Integration Engineer - Quantum Cryogenic 3D packaging",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/job/Leuven/NCG-3D-Heterogeneous-Integration-Engineer-Cryogenic-3D-packaging_JR-2601211",
+   "locations": [
+    "Leuven"
+   ],
+   "posted_at": 1796933073,
+   "source_ats": "workday",
+   "board_token": "globalfoundries:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
