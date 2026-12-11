@@ -662,5 +662,75 @@
   "level": "new-grad",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:amat:External:R2635622",
+   "company": "Applied Materials",
+   "title": "Hardware Qualification & Development Support Engineer (Entry-level)",
+   "url": "https://amat.wd1.myworkdayjobs.com/job/SingaporeSGP/Hardware-Qualification---Development-Support-Engineer--Entry-level-_R2635622",
+   "locations": [
+    "Singapore,SGP"
+   ],
+   "posted_at": 1796985219,
+   "source_ats": "workday",
+   "board_token": "amat:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:bb8d152a-1f70-45b7-a947-8f0ce9641ff7",
+   "company": "Analog Devices",
+   "title": "Design Verification Engineer Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-NC-Durham/Design-Verification-Engineer-Intern_R269966",
+   "locations": [
+    "Wilmington, MA",
+    "Durham, NC"
+   ],
+   "posted_at": 1796860800,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1796945583,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:4b4c11dc-e6ca-43b0-a41d-12cfa13ef460",
+   "company": "Micron Technology",
+   "title": "Design Engineer Intern",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---Design-Engineer_JR120379",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted_at": 1796860800,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1796947241,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
