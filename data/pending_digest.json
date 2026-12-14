@@ -803,5 +803,29 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "smartrecruiters:WesternDigital:744000166886389",
+   "company": "Western Digital",
+   "title": "Senior Intern - Technologist, Hardware Development Engineering (Studying Ph.D and Master's Degree)",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000166886389",
+   "locations": [
+    "BangPa-in, PHRA NAKHON SI AYUTTHAYA, Thailand",
+    "BangPa-in"
+   ],
+   "posted_at": 1797235002,
+   "source_ats": "smartrecruiters",
+   "board_token": "WesternDigital",
+   "employment_type": "Intern",
+   "raw_category": "Engineering & Product",
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
