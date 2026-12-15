@@ -827,5 +827,124 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:new-grad:e974c8fa-edac-4d4d-b353-93517a4a1933",
+   "company": "Micron Technology",
+   "title": "Mixed Signal Design Engineer New Grad - HBM",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Richardson-TX/New-College-Grad---Mixed-Signal-Design-Engineer--HBM_JR120683",
+   "locations": [
+    "Richardson, TX"
+   ],
+   "posted_at": 1797206400,
+   "source_ats": "aggregator",
+   "board_token": "new-grad",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797291251,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2026:602183b7-6640-4d79-86d6-dd75e12c03f3",
+   "company": "Intel",
+   "title": "Firmware Development Undergraduate Engineer Intern",
+   "url": "https://go.vansh.nyc/20J",
+   "locations": [
+    "Santa Clara, CA",
+    "Hillsboro, OR",
+    "Folsom, CA"
+   ],
+   "posted_at": 1797206400,
+   "source_ats": "aggregator",
+   "board_token": "summer2026",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": 1797296761,
+   "sponsorship": "Other"
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:7c3ce95f-d675-44af-8659-18c3612a66b3",
+   "company": "Intel",
+   "title": "Firmware Development Undergraduate Engineer Intern",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-California-Santa-Clara/Firmware-Development-Undergraduate-Engineer_JR0290066",
+   "locations": [
+    "Santa Clara, CA",
+    "Hillsboro, OR",
+    "Folsom, CA"
+   ],
+   "posted_at": 1797206400,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797293026,
+   "sponsorship": "Other"
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:25fbccb8-0c50-4b60-9d85-15eb24201522",
+   "company": "Analog Devices",
+   "title": "Design Verification Engineer Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Design-Verification-Engineering-Intern_R267107",
+   "locations": [
+    "United Kingdom"
+   ],
+   "posted_at": 1797206400,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797292100,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:ecd1105b-3909-411e-8815-40ba32acd6c6",
+   "company": "Analog Devices",
+   "title": "Digital Design Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Digital-Design-Engineering-Intern_R267109",
+   "locations": [
+    "United Kingdom"
+   ],
+   "posted_at": 1797206400,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797292101,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
