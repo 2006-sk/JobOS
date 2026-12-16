@@ -1015,5 +1015,53 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "smartrecruiters:WesternDigital:744000167364669",
+   "company": "Western Digital",
+   "title": "Intern, Firmware Engineering",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000167364669",
+   "locations": [
+    "Petaling Jaya, Selangor, Malaysia",
+    "Petaling Jaya"
+   ],
+   "posted_at": 1797402221,
+   "source_ats": "smartrecruiters",
+   "board_token": "WesternDigital",
+   "employment_type": "Intern",
+   "raw_category": "Engineering & Product",
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:3c839d4f-be08-47c8-89c4-882ae06e4405",
+   "company": "Intel",
+   "title": "CPU Physical Design Engineer Intern",
+   "url": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/US-Texas-Austin/CPU-Physical-Design-Engineering-Intern_JR0287135",
+   "locations": [
+    "Austin, TX",
+    "Santa Clara, CA"
+   ],
+   "posted_at": 1797379200,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797436315,
+   "sponsorship": "Other"
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
