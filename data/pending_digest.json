@@ -946,5 +946,74 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R267109",
+   "company": "Analog Devices",
+   "title": "Digital Design Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/United-Kingdom-Edinburgh-SC-Freer/Digital-Design-Engineering-Intern_R267109",
+   "locations": [
+    "United Kingdom, Edinburgh, SC, Freer"
+   ],
+   "posted_at": 1797400058,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R267107",
+   "company": "Analog Devices",
+   "title": "Design Verification Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/United-Kingdom-Edinburgh-SC-Freer/Design-Verification-Engineering-Intern_R267107",
+   "locations": [
+    "United Kingdom, Edinburgh, SC, Freer"
+   ],
+   "posted_at": 1797400058,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:6de8ebb2-3123-446b-8488-7757d476470a",
+   "company": "Micron Technology",
+   "title": "ATE Test Engineer Intern - DRAM",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---TSE--DRAM_JR120137",
+   "locations": [
+    "Boise, ID"
+   ],
+   "posted_at": 1797292800,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797378154,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
