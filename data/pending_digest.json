@@ -1086,5 +1086,28 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:cadence:External_Careers:R57483",
+   "company": "Cadence",
+   "title": "Intern - Design Engineering",
+   "url": "https://cadence.wd1.myworkdayjobs.com/job/BEIJING/Intern---Design-Engineering_R57483",
+   "locations": [
+    "BEIJING"
+   ],
+   "posted_at": 1796959638,
+   "source_ats": "workday",
+   "board_token": "cadence:External_Careers",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
