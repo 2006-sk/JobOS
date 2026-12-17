@@ -1109,5 +1109,105 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:f5e89752-6a73-42f3-8fb4-9b065c8ce9e8",
+   "company": "Western Digital",
+   "title": "Hardware Engineering Intern",
+   "url": "https://jobs.smartrecruiters.com/WesternDigital/744000160975864",
+   "locations": [
+    "Fremont, CA",
+    "Rochester, MN",
+    "San Jose, CA",
+    "Irvine, CA",
+    "Colorado Springs, CO",
+    "Longmont, CO"
+   ],
+   "posted_at": 1794347907,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797494206,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:8578bf80-9870-40b7-b3b8-cfe9e1202524",
+   "company": "Rivian",
+   "title": "Electrical Hardware Intern - Design & Test",
+   "url": "https://careers.rivian.com/jobs/34307?icims=1&lang=en-us",
+   "locations": [
+    "Palo Alto, CA",
+    "Irvine, CA",
+    "Carson, CA"
+   ],
+   "posted_at": 1791584746,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797494190,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:0f04da7a-b687-4037-9801-2e842aeea9d5",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Electromechanical Design Engineer Intern",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b/application?embed=true",
+   "locations": [
+    "Vancouver, BC, Canada"
+   ],
+   "posted_at": 1792718954,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797494190,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:b24d7620-3341-43b3-9941-d96a5e56a725",
+   "company": "Rivian and Volkswagen Group Technologies",
+   "title": "Electromechanical Design Engineering Intern - Summer 2027",
+   "url": "https://jobs.ashbyhq.com/rivianvw.tech/e05c3bd0-caf9-45c0-98e4-c8944eaf5ac7/application?embed=true",
+   "locations": [
+    "Palo Alto, CA",
+    "Irvine, CA"
+   ],
+   "posted_at": 1792718954,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797494041,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
