@@ -190,6 +190,63 @@ companies:
     token: "WesternDigital"
 
 # ---------------------------------------------------------------------------
+
+  - company: "Skydio"
+    tier: "unranked"
+    ats: ashby
+    token: "skydio"
+
+  - company: "Toyota Research Institute"
+    tier: "unranked"
+    ats: lever
+    token: "tri"
+
+  - company: "Samsung"
+    tier: "unranked"
+    ats: greenhouse
+    token: "samsungsemiconductor"
+
+  - company: "Zoox"
+    tier: "unranked"
+    ats: lever
+    token: "zoox"
+
+  - company: "Capital One"
+    tier: "unranked"
+    ats: workday
+    token: "capitalone"
+    site: "Capital_One"
+    host: "capitalone.wd12.myworkdayjobs.com"
+
+  - company: "Salesforce"
+    tier: "unranked"
+    ats: workday
+    token: "salesforce"
+    site: "External_Career_Site"
+    host: "salesforce.wd12.myworkdayjobs.com"
+
+  - company: "Shield AI"
+    tier: "unranked"
+    ats: ashby
+    token: "shield"
+
+  - company: "Bose"
+    tier: "unranked"
+    ats: workday
+    token: "boseallaboutme"
+    site: "Bose_Careers"
+    host: "boseallaboutme.wd503.myworkdayjobs.com"
+
+  - company: "Atoms"
+    tier: "unranked"
+    ats: greenhouse
+    token: "cssmerge"
+
+  - company: "SharkNinja"
+    tier: "unranked"
+    ats: greenhouse
+    token: "sharkninjaoperatingllc"
+
 # UNRESOLVED -- no public job-board API we can reach.
 #
 # These run proprietary career sites (Apple, Google, Amazon, Microsoft,
