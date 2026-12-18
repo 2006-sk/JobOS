@@ -1232,5 +1232,143 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR116718",
+   "company": "Micron",
+   "title": "Process Engineer Intern - VMEC",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/Manassas-VA----Fab-6/Process-Engineer-Intern---VMEC_JR116718",
+   "locations": [
+    "Manassas, VA -  Fab 6"
+   ],
+   "posted_at": 1797513214,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR120088",
+   "company": "Micron",
+   "title": "New College Grad - Thermals IC Packaging Engineer",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/Boise-ID---Main-Site/New-College-Grad---Thermals-IC-Packaging-Engineer_JR120088",
+   "locations": [
+    "Boise, ID - Main Site"
+   ],
+   "posted_at": 1797513214,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R267549",
+   "company": "Analog Devices",
+   "title": "RF Design Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-MA-Wilmington/RF-Design-Engineering-Intern_R267549-1",
+   "locations": [
+    "US, MA, Wilmington"
+   ],
+   "posted_at": 1797513214,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R267571",
+   "company": "Analog Devices",
+   "title": "Mechanical Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-MA-Chelmsford-Elizabeth/Mechanical-Engineering-Intern_R267571",
+   "locations": [
+    "US, MA, Chelmsford, Elizabeth"
+   ],
+   "posted_at": 1797513214,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:amat:External:R2636201",
+   "company": "Applied Materials",
+   "title": "New College Grad - Process Engineer - MS/PhD (Spring 2027)",
+   "url": "https://amat.wd1.myworkdayjobs.com/job/Santa-ClaraCA/New-College-Grad---Process-Engineer---MS-PhD--Winter-2026-_R2636201",
+   "locations": [
+    "Santa Clara,CA"
+   ],
+   "posted_at": 1797513220,
+   "source_ats": "workday",
+   "board_token": "amat:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:new-grad:1f567b89-2df7-46ea-8339-8d32c6b8e422",
+   "company": "Micron Technology",
+   "title": "NAND Custom Test Circuit Design Engineer New Grad",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/NAND-Custom-Test-Circuit-Design-Engineer_JR117243",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted_at": 1794355200,
+   "source_ats": "aggregator",
+   "board_token": "new-grad",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797587151,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
