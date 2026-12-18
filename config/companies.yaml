@@ -190,6 +190,61 @@ companies:
     token: "WesternDigital"
 
 # ---------------------------------------------------------------------------
+
+  - company: "Toyota Research Institute"
+    tier: "unranked"
+    ats: lever
+    token: "tri"
+
+  - company: "Marvell"
+    tier: "unranked"
+    ats: workday
+    token: "marvell"
+    site: "MarvellCareers"
+    host: "marvell.wd1.myworkdayjobs.com"
+
+  - company: "Rockwell Automation"
+    tier: "unranked"
+    ats: workday
+    token: "rockwellautomation"
+    site: "External-Rockwell-Automation-Early-Careers"
+    host: "rockwellautomation.wd1.myworkdayjobs.com"
+
+  - company: "Samsung"
+    tier: "unranked"
+    ats: greenhouse
+    token: "samsungsemiconductor"
+
+  - company: "Skydio"
+    tier: "unranked"
+    ats: ashby
+    token: "skydio"
+
+  - company: "Zoox"
+    tier: "unranked"
+    ats: lever
+    token: "zoox"
+
+  - company: "Shield AI"
+    tier: "unranked"
+    ats: ashby
+    token: "shield"
+
+  - company: "Atoms"
+    tier: "unranked"
+    ats: greenhouse
+    token: "cssmerge"
+
+  - company: "SharkNinja"
+    tier: "unranked"
+    ats: greenhouse
+    token: "sharkninjaoperatingllc"
+
+  - company: "Astranis"
+    tier: "unranked"
+    ats: greenhouse
+    token: "astranis"
+
 # UNRESOLVED -- no public job-board API we can reach.
 #
 # These run proprietary career sites (Apple, Google, Amazon, Microsoft,
