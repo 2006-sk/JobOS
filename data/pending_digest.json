@@ -1370,5 +1370,51 @@
   "level": "new-grad",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "greenhouse:virtu:6440066002",
+   "company": "Virtu Financial",
+   "title": "Internship \u2013 Site Reliability Engineer",
+   "url": "https://job-boards.greenhouse.io/virtu/jobs/6440066002",
+   "locations": [
+    "New York"
+   ],
+   "posted_at": 1665684444,
+   "source_ats": "greenhouse",
+   "board_token": "virtu",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": 1797625391,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:f9216fe2-3894-4730-a76a-0483aad08b1d",
+   "company": "Micron Technology",
+   "title": "SSD Firmware Intern",
+   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---SSD-Firmware_JR120703",
+   "locations": [
+    "San Jose, CA"
+   ],
+   "posted_at": 1797552000,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1797621705,
+   "sponsorship": "Other"
+  },
+  "tier": "unranked",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
