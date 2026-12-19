@@ -1,6 +1,6 @@
 {
  "version": 1,
- "count": 43927,
+ "count": 43928,
  "entries": {
   "aggregator:new-grad:00592559-74bf-4659-b573-2b630465cfc8": 1786971939,
   "aggregator:new-grad:005d6bd1-909d-4bab-a19c-5c00733fdc7e": 1791315910,
@@ -41720,6 +41720,7 @@
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031773": 1797478057,
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031777": 1797478057,
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031792": 1797478058,
+  "workday:nvidia:NVIDIAExternalCareerSite:JR2031794": 1797704126,
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031797": 1797478057,
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031802": 1797400064,
   "workday:nvidia:NVIDIAExternalCareerSite:JR2031814": 1797555344,
