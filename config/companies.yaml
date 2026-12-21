@@ -190,6 +190,65 @@ companies:
     token: "WesternDigital"
 
 # ---------------------------------------------------------------------------
+
+  - company: "Astera Labs"
+    tier: "unranked"
+    ats: greenhouse
+    token: "asteraearlycareer2027"
+
+  - company: "Toyota Research Institute"
+    tier: "unranked"
+    ats: lever
+    token: "tri"
+
+  - company: "Skydio"
+    tier: "unranked"
+    ats: ashby
+    token: "skydio"
+
+  - company: "Samsung"
+    tier: "unranked"
+    ats: greenhouse
+    token: "samsungsemiconductor"
+
+  - company: "Zoox"
+    tier: "unranked"
+    ats: lever
+    token: "zoox"
+
+  - company: "Capital One"
+    tier: "unranked"
+    ats: workday
+    token: "capitalone"
+    site: "Capital_One"
+    host: "capitalone.wd12.myworkdayjobs.com"
+
+  - company: "Shield AI"
+    tier: "unranked"
+    ats: ashby
+    token: "shield"
+
+  - company: "RTX"
+    tier: "unranked"
+    ats: workday
+    token: "globalhr"
+    site: "rec_rtx_ext_gateway"
+    host: "globalhr.wd5.myworkdayjobs.com"
+
+  - company: "Copart"
+    tier: "unranked"
+    ats: workday
+    token: "copart"
+    site: "copart"
+    host: "copart.wd12.myworkdayjobs.com"
+
+  - company: "T-Mobile"
+    tier: "unranked"
+    ats: workday
+    token: "tmobile"
+    site: "External"
+    host: "tmobile.wd1.myworkdayjobs.com"
+
 # UNRESOLVED -- no public job-board API we can reach.
 #
 # These run proprietary career sites (Apple, Google, Amazon, Microsoft,
