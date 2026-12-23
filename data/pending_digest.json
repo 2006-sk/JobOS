@@ -1554,5 +1554,28 @@
   "level": "new-grad",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:analogdevices:External:R267990",
+   "company": "Analog Devices",
+   "title": "Design Verification Engineering Intern",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/job/US-AZ-Chandler-East-Elliot/Design-Verification-Engineering-Intern_R267990-1",
+   "locations": [
+    "US, AZ, Chandler, East Elliot"
+   ],
+   "posted_at": 1797962781,
+   "source_ats": "workday",
+   "board_token": "analogdevices:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
