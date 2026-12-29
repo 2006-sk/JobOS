@@ -1715,5 +1715,74 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:new-grad:78ffbe83-d10b-42f0-b68b-e79745882fc0",
+   "company": "GlobalFoundries",
+   "title": "CPU IP Design Engineer New Grad",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/CPU-IP-Design-Engineer--2027-New-College-Graduate-_JR-2604077",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted_at": 1798502400,
+   "source_ats": "aggregator",
+   "board_token": "new-grad",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1798571725,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2026:64e214c7-b04e-4917-8972-51a0151aaf1d",
+   "company": "GlobalFoundries",
+   "title": "Design Engineer Intern, CPU IP Engineering",
+   "url": "https://go.vansh.nyc/2cv",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted_at": 1798502400,
+   "source_ats": "aggregator",
+   "board_token": "summer2026",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": 1798565870,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "aggregator:summer2027:ae393586-ec51-4396-bd7d-27bc404e67d8",
+   "company": "GlobalFoundries",
+   "title": "Design Engineer Intern - CPU IP Engineering",
+   "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/Design-Engineer-Intern--CPU-IP-Engineering--Summer-2027-_JR-2604032-1",
+   "locations": [
+    "Santa Clara, CA"
+   ],
+   "posted_at": 1798502400,
+   "source_ats": "aggregator",
+   "board_token": "summer2027",
+   "employment_type": null,
+   "raw_category": "Hardware",
+   "first_seen_at": null,
+   "updated_at": 1798559281,
+   "sponsorship": "Other"
+  },
+  "tier": "2",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
