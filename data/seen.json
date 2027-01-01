@@ -1,6 +1,6 @@
 {
  "version": 1,
- "count": 45157,
+ "count": 45159,
  "entries": {
   "aggregator:new-grad:00592559-74bf-4659-b573-2b630465cfc8": 1786971939,
   "aggregator:new-grad:005d6bd1-909d-4bab-a19c-5c00733fdc7e": 1791315910,
@@ -1032,6 +1032,7 @@
   "aggregator:summer2026:bee4019b-4266-4a8a-8263-bde962c85458": 1792266025,
   "aggregator:summer2026:c05efabc-e56c-42df-acdf-6792be1be56d": 1786971939,
   "aggregator:summer2026:c1f70d5f-5bf6-460b-a8da-482ccf71c649": 1795218942,
+  "aggregator:summer2026:c27c3d85-32e9-44c2-9078-1814fe956c9f": 1798826431,
   "aggregator:summer2026:c4bcc390-2e9e-4a1d-b1d8-02c8f170e9a5": 1792780717,
   "aggregator:summer2026:c57978d9-d708-4381-8e51-fb2ed61cd5c1": 1786971939,
   "aggregator:summer2026:c6e7a7e2-7ba2-4e42-b50c-2b0b80496640": 1786971939,
@@ -10450,6 +10451,7 @@
   "greenhouse:andurilindustries:5340398007": 1798594151,
   "greenhouse:andurilindustries:5340400007": 1798594151,
   "greenhouse:andurilindustries:5340401007": 1798594151,
+  "greenhouse:andurilindustries:5341663007": 1798826431,
   "greenhouse:appian:6777979": 1787652167,
   "greenhouse:appian:7013265": 1787652167,
   "greenhouse:appian:7325637": 1786971939,
