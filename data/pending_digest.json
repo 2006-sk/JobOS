@@ -1891,5 +1891,51 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR120783",
+   "company": "Micron",
+   "title": "Intern, Test Engineering",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/MSB-Singapore/Intern--Test-Engineering_JR120783",
+   "locations": [
+    "MSB, Singapore"
+   ],
+   "posted_at": 1798680762,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:micron:External:JR120782",
+   "company": "Micron",
+   "title": "Intern, Test Engineering",
+   "url": "https://micron.wd1.myworkdayjobs.com/job/MSB-Singapore/Intern--Test-Engineering_JR120782",
+   "locations": [
+    "MSB, Singapore"
+   ],
+   "posted_at": 1798680762,
+   "source_ats": "workday",
+   "board_token": "micron:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "1",
+  "level": "internship",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
