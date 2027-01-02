@@ -2006,5 +2006,51 @@
   "level": "internship",
   "field": "stretch",
   "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:amat:External:R2634982",
+   "company": "Applied Materials",
+   "title": "Hardware Qualification & Development Support Engineer (Entry-level)",
+   "url": "https://amat.wd1.myworkdayjobs.com/job/SingaporeSGP/Hardware-Qualification---Development-Support-Engineer--Entry-level-_R2634982",
+   "locations": [
+    "Singapore,SGP"
+   ],
+   "posted_at": 1798869171,
+   "source_ats": "workday",
+   "board_token": "amat:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
+ },
+ {
+  "listing": {
+   "id": "workday:amat:External:R2634983",
+   "company": "Applied Materials",
+   "title": "Hardware Qualification & Development Support Team Engineer (Entry-level)",
+   "url": "https://amat.wd1.myworkdayjobs.com/job/SingaporeSGP/Hardware-Qualification---Development-Support-Team-Engineer--Entry-level-_R2634983-1",
+   "locations": [
+    "Singapore,SGP"
+   ],
+   "posted_at": 1798869172,
+   "source_ats": "workday",
+   "board_token": "amat:External",
+   "employment_type": null,
+   "raw_category": null,
+   "first_seen_at": null,
+   "updated_at": null,
+   "sponsorship": null
+  },
+  "tier": "2",
+  "level": "new-grad",
+  "field": "stretch",
+  "excluded_reason": null
  }
 ]
